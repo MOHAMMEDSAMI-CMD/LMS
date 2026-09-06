@@ -1,5 +1,5 @@
 import User from "../models/User.js"
-import Purchase from '../models/Purchase.js';
+import Purchase from "../models/Purchase.js";
 import Stripe from 'stripe';
 import Course from "../models/Course.js";
 
@@ -59,7 +59,7 @@ export const purchaseCourse = async (req, res) => {
 
         const currency = process.env.CURRENCY.toLowerCase()
 
-        // Creaying line items to for Stripe
+        // Creating line items to for Stripe
         const line_items = [{
             price_data:{
                 currency,
